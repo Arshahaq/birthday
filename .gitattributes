@@ -1,3 +1,4 @@
+dist/assets/cake.glb filter=lfs diff=lfs merge=lfs -text
 public/cake.glb filter=lfs diff=lfs merge=lfs -text
 public/cake1.glb filter=lfs diff=lfs merge=lfs -text
 public/candle.glb filter=lfs diff=lfs merge=lfs -text
